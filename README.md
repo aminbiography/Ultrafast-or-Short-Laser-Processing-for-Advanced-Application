@@ -14,8 +14,8 @@ The following resources provide access to the project documentation and presenta
 
 | Resource                                                                                                                              | Description                                                                                      |
 | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| [Live Web-Based Academic Project](https://aminbiography.github.io/Ultrafast-or-short-laser-processing-for-advanced-application/)      | Browse the web-based project documentation.                                                      |
-| [Academic Presentation – Google Slides](https://docs.google.com/presentation/d/1s9r5FhZTcpHJZlg9hu3Xsdx208VXPMyY/edit?usp=drive_link) | View the academic presentation, *Data Transmission Medium and Methods for Cyber Threat Defense*. |
+| [Live Web-Based Academic Project](https://aminbiography.github.io/Ultrafast-or-short-laser-processing-for-advanced-application/)      | Browse the academic web-based project documentation.                                                      |
+| [Academic Presentation – Google Slides](https://docs.google.com/presentation/d/1s9r5FhZTcpHJZlg9hu3Xsdx208VXPMyY/edit?usp=drive_link) | View the academic presentation.|
 | [Full Academic Project Submission](https://drive.google.com/file/d/1DtaJGHYT3bGVtbr73UM-v-reJjPlPk1l/view)                            | Access the full academic project submission.                                                     |
 | [GitHub Repository](https://github.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application)                    | Explore the project files and presentation images.                                               |
 
@@ -147,97 +147,106 @@ The presentation contains 20 slides covering technical explanations, diagrams, p
 
 **Presentation period:** 2020–2023
 
+## Presentation Slide Gallery
+
+The following gallery displays all 20 presentation images in their original sequence. Each image is stored in the repository under `Academic-Presentation/`.
+
+**Presentation period:** 2020–2023
+
 [**View the Google Slides Presentation**](https://docs.google.com/presentation/d/1s9r5FhZTcpHJZlg9hu3Xsdx208VXPMyY/edit?usp=drive_link)
 
 [**View the Full Academic Project Submission**](https://drive.google.com/file/d/1DtaJGHYT3bGVtbr73UM-v-reJjPlPk1l/view)
 
 ## Presentation Slide Gallery
 
-The following gallery displays all 20 presentation images in their original sequence. Each image is stored in the repository under `Academic-Presentation/`.
+***The following gallery displays all 20 academic presentation images in their original sequence.***
 
-\<details> \<summary>\<strong>View all 20 academic presentation slides\</strong>\</summary>
+<details>
+<summary><strong>View all 20 academic presentation slides</strong></summary>
 
 ### Slide 01
 
-
+![Slide 01](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-01.jpg)
 
 ### Slide 02
 
-
+![Slide 02](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-02.jpg)
 
 ### Slide 03
 
-
+![Slide 03](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-03.jpg)
 
 ### Slide 04
 
-
+![Slide 04](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-04.jpg)
 
 ### Slide 05
 
-
+![Slide 05](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-05.jpg)
 
 ### Slide 06
 
-
+![Slide 06](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-06.jpg)
 
 ### Slide 07
 
-
+![Slide 07](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-07.jpg)
 
 ### Slide 08
 
-
+![Slide 08](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-08.jpg)
 
 ### Slide 09
 
-
+![Slide 09](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-09.jpg)
 
 ### Slide 10
 
-
+![Slide 10](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-10.jpg)
 
 ### Slide 11
 
-
+![Slide 11](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-11.jpg)
 
 ### Slide 12
 
-
+![Slide 12](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-12.jpg)
 
 ### Slide 13
 
-
+![Slide 13](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-13.jpg)
 
 ### Slide 14
 
-
+![Slide 14](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-14.jpg)
 
 ### Slide 15
 
-
+![Slide 15](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-15.jpg)
 
 ### Slide 16
 
-
+![Slide 16](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-16.jpg)
 
 ### Slide 17
 
-
+![Slide 17](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-17.jpg)
 
 ### Slide 18
 
-
+![Slide 18](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-18.jpg)
 
 ### Slide 19
 
-
+![Slide 19](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-19.jpg)
 
 ### Slide 20
 
+![Slide 20](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-20.jpg)
 
+</details>
 
-\</details>
+---
 
 ---
 
@@ -346,3 +355,16 @@ This repository preserves academic project documentation, presentation materials
 ## Research and Technical Keywords
 
 #UltrafastLaserProcessing #ShortPulseLaser #UltrashortPulseLaser #LaserTechnology #LaserApplications #Photonics #AppliedPhysics #OpticalEngineering #OpticalCommunication #OpticalFiber #FiberOptics #OpticalDataCommunication #OpticalSignalProcessing #SignalProcessing #DigitalSignalProcessing #SignalAnalysis #SignalDetection #SignalTransmission #SignalReception #SignalQuality #SignalIntegrity #SignalAttenuation #SignalAmplification #SignalModulation #SignalDemodulation #SignalStrength #ElectromagneticPrinciples #CommunicationSystems #DataTransmission #DigitalCommunication #Telecommunication #ApplicationLayer #ApplicationLayerProtocols #NetworkProtocols #NetworkCommunication #NetworkSecurity #CyberSecurity #InformationSecurity #DataSecurity #SecureCommunication #DataEncryption #ThreatDetection #CommunicationEngineering #ElectronicsAndCommunication #ScientificResearch #LaserResearch #ResearchProject #ThesisResearch #JahangirnagarUniversity #MohammadAminulIslam
+
+
+
+
+
+
+
+
+
+
+
+
+
