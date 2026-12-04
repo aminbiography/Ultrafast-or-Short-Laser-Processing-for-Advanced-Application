@@ -304,13 +304,13 @@ GitHub: [@aminbiography](https://github.com/aminbiography)
 
 ---
 
-## Copyright
+## Copyright and Usage
 
-Copyright © 2020–2023 Mohammad Aminul Islam.
+All original content in this repository, including presentation materials and academic documentation, was independently created by the author. References and citations are provided wherever external sources have been consulted.
 
-All rights reserved.
+All original materials are protected by applicable copyright laws. Reproduction, redistribution, modification, or commercial use of these materials requires prior permission from the copyright holder.
 
-This repository preserves academic project documentation, presentation materials, and associated research content. Reproduction, redistribution, or commercial use of original materials should obtain the appropriate permission from the rights holder. Third-party materials remain subject to their respective copyright and licensing terms.
+© Mohammad Aminul Islam. All rights reserved.
 
 ---
 
