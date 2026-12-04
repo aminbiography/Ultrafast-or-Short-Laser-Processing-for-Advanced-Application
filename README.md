@@ -14,8 +14,14 @@ The repository represents an academic research phase focused on ultrafast laser 
 
 ---
 
-**Live Project:**  
+**Live Web based Academic presentation:**  
 [View Academic Project Web App](https://aminbiography.github.io/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/)
+
+**Live Google slide based Academic presentation :**
+[View Google Slides Presentation](https://docs.google.com/presentation/d/1s9r5FhZTcpHJZlg9hu3Xsdx208VXPMyY/edit?usp=drive_link)
+
+**Academic Full project Submission**  
+[View full project](https://drive.google.com/file/d/1DtaJGHYT3bGVtbr73UM-v-reJjPlPk1l/view)
 
 ---
 
