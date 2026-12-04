@@ -26,7 +26,7 @@ The following resources provide access to the project website, associated academ
 
 **1. Live Web-Based Academic Project**
 
-[View Academic Project Web App](https://aminbiography.github.io/Ultrafast-or-short-laser-processing-for-advanced-application/)
+[View Academic Project Web App](https://aminbiography.github.io/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/)
 
 **2. Google Slides Academic Presentation**
 
