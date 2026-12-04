@@ -278,13 +278,13 @@ The following sources are listed in the academic presentation. Online links are 
 
 3. Dennis H. Goldstein, *[Polarized Light, Second Edition, Revised and Expanded](https://www.gbv.de/dms/ilmenau/toc/377235016.PDF)*, Marcel Dekker, 2003.
 
-4. Donald P. Leach and Albert Paul Malvino, *Digital Principles and Applications*, Seventh Edition. [Library catalogue record](https://lib.cst.edu.bt/bib/5734).
+4. Donald P. Leach and Albert Paul Malvino, *Digital Principles and Applications*, Seventh Edition. [Library catalogue record](https://soaneemrana.org/onewebmedia/DIGITAL%20PRINCIPLES%20AND%20APPLICATION%20BY%20LEACH%20&%20MALVINO.pdf).
 
 5. [Wikipedia](https://www.wikipedia.org/).
 
 6. M. E. Fermann, A. Galvanauskas, G. Sucha, and D. Harter, *[Fiber Lasers for Ultrafast Optics](https://www.researchgate.net/publication/225704433_Fiberlasers_for_ultrafast_optics)*.
 
-7. Behrouz A. Forouzan, *[Data Communications and Networking](https://library.ibsu.ac.pg/cgi-bin/koha/opac-detail.pl?biblionumber=2001)*, Chapter 7: Transmission Media, page 198.
+7. Behrouz A. Forouzan, *[Data Communications and Networking](https://www.slideshare.net/slideshow/data-communications-and-networking-by-behrouz-aforouzanpdf/267609037)*, Chapter 7: Transmission Media, page 198.
 
 8. Clifford Headley and Govind P. Agrawal, *[Raman Amplification in Fiber Optical Communication Systems](https://books.google.com/books?id=llzJB8qKGBEC)*, pages 23–24.
 
