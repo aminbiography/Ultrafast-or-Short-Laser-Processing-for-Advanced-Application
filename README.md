@@ -17,7 +17,6 @@ The following resources provide access to the project documentation and presenta
 | [Live Web-Based Academic Project](https://aminbiography.github.io/Ultrafast-or-short-laser-processing-for-advanced-application/)      | Browse the academic web-based project documentation.                                                      |
 | [Academic Presentation – Google Slides](https://docs.google.com/presentation/d/1s9r5FhZTcpHJZlg9hu3Xsdx208VXPMyY/edit?usp=drive_link) | View the academic presentation.|
 | [Full Academic Project Submission](https://drive.google.com/file/d/1DtaJGHYT3bGVtbr73UM-v-reJjPlPk1l/view)                            | Access the full academic project submission.                                                     |
-| [GitHub Repository](https://github.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application)                    | Explore the project files and presentation images.                                               |
 
 ---
 
@@ -135,9 +134,7 @@ The related academic presentation also discusses data transmission media and com
 
 ## Academic Presentation
 
-**Presentation period:** 2020–2023
-
-## Presentation Slide Gallery
+### Presentation Slide Gallery
 
 ***The following gallery displays all 20 academic presentation images in their original sequence.***
 
