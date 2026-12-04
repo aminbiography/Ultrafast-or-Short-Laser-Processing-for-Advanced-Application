@@ -135,34 +135,13 @@ The related academic presentation also discusses data transmission media and com
 
 ## Academic Presentation
 
-### Data Transmission Medium and Methods for Cyber Threat Defense
-
-The associated academic presentation is titled:
-
-**Data Transmission Medium and Methods for Cyber Threat Defense**
-
-It is a related academic presentation preserved with this repository. Its subject is broader data communication and transmission media; it should be distinguished from the main research topic of ultrafast or short laser processing.
-
-The presentation contains 20 slides covering technical explanations, diagrams, proposed perspectives, conclusions, references, and acknowledgements.
-
 **Presentation period:** 2020–2023
-
-## Presentation Slide Gallery
-
-The following gallery displays all 20 presentation images in their original sequence. Each image is stored in the repository under `Academic-Presentation/`.
-
-**Presentation period:** 2020–2023
-
-[**View the Google Slides Presentation**](https://docs.google.com/presentation/d/1s9r5FhZTcpHJZlg9hu3Xsdx208VXPMyY/edit?usp=drive_link)
-
-[**View the Full Academic Project Submission**](https://drive.google.com/file/d/1DtaJGHYT3bGVtbr73UM-v-reJjPlPk1l/view)
 
 ## Presentation Slide Gallery
 
 ***The following gallery displays all 20 academic presentation images in their original sequence.***
 
-<details>
-<summary><strong>View all 20 academic presentation slides</strong></summary>
+**Presentation period:** 2020–2023
 
 ### Slide 01
 
@@ -243,10 +222,6 @@ The following gallery displays all 20 presentation images in their original sequ
 ### Slide 20
 
 ![Slide 20](https://raw.githubusercontent.com/aminbiography/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/refs/heads/main/Academic-Presentation/Academic-Presentation-20.jpg)
-
-</details>
-
----
 
 ---
 
@@ -342,19 +317,13 @@ This repository preserves academic project documentation, presentation materials
 
 ---
 
-## Research and Technical Keywords
-
-`Ultrafast Laser` · `Short Pulse Laser` · `Laser Physics` · `Spontaneous Emission` · `Stimulated Emission` · `Laser Amplification` · `Ultrashort Pulses` · `Optical Physics` · `Optical Fiber` · `Fiber Optic Communication` · `Optical Signal Processing` · `Data Transmission` · `Electromagnetism` · `Geomagnetism` · `Applied Physics` · `Electronics` · `Communication Systems` · `Advanced Optical Technologies`
-
----
-
 **Academic Research Project | Jahangirnagar University | Applied Physics & Electronics**
 
 ---
 
-## Research and Technical Keywords
+## Research and Keywords
 
-#UltrafastLaserProcessing #ShortPulseLaser #UltrashortPulseLaser #LaserTechnology #LaserApplications #Photonics #AppliedPhysics #OpticalEngineering #OpticalCommunication #OpticalFiber #FiberOptics #OpticalDataCommunication #OpticalSignalProcessing #SignalProcessing #DigitalSignalProcessing #SignalAnalysis #SignalDetection #SignalTransmission #SignalReception #SignalQuality #SignalIntegrity #SignalAttenuation #SignalAmplification #SignalModulation #SignalDemodulation #SignalStrength #ElectromagneticPrinciples #CommunicationSystems #DataTransmission #DigitalCommunication #Telecommunication #ApplicationLayer #ApplicationLayerProtocols #NetworkProtocols #NetworkCommunication #NetworkSecurity #CyberSecurity #InformationSecurity #DataSecurity #SecureCommunication #DataEncryption #ThreatDetection #CommunicationEngineering #ElectronicsAndCommunication #ScientificResearch #LaserResearch #ResearchProject #ThesisResearch #JahangirnagarUniversity #MohammadAminulIslam
+#UltrafastLaserProcessing #ShortPulseLaser #UltrashortPulseLaser #LaserTechnology #Photonics #AppliedPhysics #Electronics #OpticalEngineering #OpticalCommunication #OpticalFiber #OpticalDataCommunication #OpticalSignalProcessing #SignalProcessing #SignalTransmission #CommunicationSystems #DataTransmission #ApplicationLayer #ApplicationLayerProtocols #NetworkSecurity #CyberSecurity #InformationSecurity #ResearchProject #ThesisResearch #JahangirnagarUniversity #MohammadAminulIslam
 
 
 
