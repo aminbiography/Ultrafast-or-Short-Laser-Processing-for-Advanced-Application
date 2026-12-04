@@ -1,10 +1,10 @@
  # Ultrafast or Short Laser Processing for Advanced Applications
 
-**Academic Research Archive | Applied Physics & Electronics**
+**Academic Research Project | Applied Physics & Electronics**
 
-This repository preserves and documents my previous academic work, research interests, thesis-related materials, and associated technical presentations.
+This repository preserves and documents my academic work, research interests, thesis-related materials, and associated technical presentations.
 
-The repository represents an academic research phase focused on ultrafast laser technology, optical communication, signal processing, and advanced applications of applied physics.
+The repository represents an academic research phase focused on ultrafast laser technology, optical communication, signal processing, and advanced applications of applied physics with focused on *Optical Data Communication Systems: From Physical Signal Processing to Application Layer Protocols*.
 
 **Author:** Mohammad Aminul Islam  
 **Institution:** Jahangirnagar University (JU), Bangladesh  
@@ -16,9 +16,6 @@ The repository represents an academic research phase focused on ultrafast laser 
 
 **Live Project:**  
 [View Academic Project Web App](https://aminbiography.github.io/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/)
-
-**Project Subtitle:**  
-*Optical Data Communication Systems: From Physical Signal Processing to Application Layer Protocols*
 
 ---
 
@@ -43,7 +40,7 @@ This repository serves as an academic archive of my previous research work assoc
 
 **Ultrafast or Short Laser Processing for Advanced Applications**
 
-The academic work explores the relationship between ultrafast laser technology, optical phenomena, electromagnetic principles, signal processing, and advanced optical communication systems.
+The academic work explores the relationship between ultrafast laser technology, optical phenomena, electromagnetic principles, signal processing, and advanced optical communication systems and protocols. 
 
 It preserves research-related materials, technical documentation, and associated academic resources developed during my academic engagement.
 
@@ -103,6 +100,7 @@ The academic research domain covers the following related technical areas:
 - Optical signal processing
 - Communication technologies
 - Transmission efficiency
+- Transmission Protocols
 - Advanced applications of laser technology
 
 ## Research Focus
@@ -134,7 +132,8 @@ It is included as a related academic presentation and technical reference, separ
 
 **Presentation Reference:**
 
-Islam, M. A. (2020–2026). *Data Transmission Medium and Methods for Cyber Threat Defense*. Google Slides.
+Mohammad Aminul Islam (2020–2023). 
+Google Slides.
 
 [View Google Slides Presentation](https://docs.google.com/presentation/d/1s9r5FhZTcpHJZlg9hu3Xsdx208VXPMyY/edit?usp=drive_link)
 
@@ -174,7 +173,7 @@ GitHub: [@aminbiography](https://github.com/aminbiography)
 
 ## Copyright and Intellectual Property
 
-**© 2020–2026 Mohammad Aminul Islam. All Rights Reserved.**
+**© 2020–2023 Mohammad Aminul Islam. All Rights Reserved.**
 
 Original research documentation, presentation materials, written content, figures, diagrams, and other original contributions contained in this repository are attributed to Mohammad Aminul Islam, subject to the rights of their respective third-party owners.
 
