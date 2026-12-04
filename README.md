@@ -1,8 +1,4 @@
-  
-**Live URL:**  https://aminbiography.github.io/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/
-    
----                                           
-# Ultrafast or Short Laser Processing for Advanced Applications
+ # Ultrafast or Short Laser Processing for Advanced Applications
 
 **Academic Research Archive | Applied Physics & Electronics**
 
@@ -19,7 +15,7 @@ The repository represents an academic research phase focused on ultrafast laser 
 ---
 
 **Live Project:**  
-[View Academic Project Website](https://aminbiography.github.io/Ultrafast-or-short-laser-processing-for-advanced-application/)
+[View Academic Project Web App](https://aminbiography.github.io/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/)
 
 **Project Subtitle:**  
 *Optical Data Communication Systems: From Physical Signal Processing to Application Layer Protocols*
