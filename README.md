@@ -239,33 +239,54 @@ The presentation and project materials include the following concepts:
 
 ## Conclusion and Research Perspective
 
-The project brings together fundamental concepts in laser physics, ultrafast optical pulses, electromagnetic phenomena, and optical-fiber communication.
+This academic project is primarily concerned with electromagnetic fields associated with signal propagation and their relationship to ultrafast laser processing, optical signal characteristics, and advanced data communication.
 
-The academic presentation highlights the importance of ultrashort laser pulses, coherent emission, pulse amplification, and optical-fiber transmission in the wider field of optical technologies.
+The research brings together electromagnetic principles, laser physics, ultrafast optical pulses, optical-fiber communication, signal processing, and digital communication systems. It considers how the electromagnetic properties of signals relate to their generation, processing, propagation, transmission, and reception.
 
-It also identifies technical challenges associated with ultrafast laser systems, including:
+The project discusses the generation of ultrashort laser pulses through the coherent emission of multiple light modes in phase. It also examines the broad energy bandwidth associated with ultrashort pulses and the relationship between time and frequency described by the Fourier transform.
 
+**Technical Challenges and Areas for Investigation**
+
+- Electromagnetic field behavior associated with signal propagation
+- Signal processing, signal strength, and signal quality
+- Magnetic-field observation and geomagnetic considerations
 - Dispersion control
 - Laser-induced damage
 - Reflectivity
-- Advanced optical components and coating solutions
+- Development of advanced optical components and coating solutions
 
-The presentation proposes considering ultrafast laser technology in relation to higher-speed optical signal transmission. It also raises questions about magnetic-field shielding and optical-fiber communication.
+**Broader Research Directions**
 
-These ideas represent the project's academic analysis and proposed research perspectives. They should not be interpreted as measured performance improvements or experimentally validated findings unless supported by separate experimental evidence.
+- Exploring the relationship between electromagnetic signal characteristics and data processing
+- Understanding signal generation, encoding, transmission, propagation, and reception
+- Investigating the relationship between optical signal processing and communication protocols
+- Examining optical data communication in relation to network protocols and the application layer
+- Considering the potential application of ultrafast laser technology in optical-fiber communication for higher-speed signal transmission
+- Exploring whether magnetic-field observation or shielding could be relevant to optical-fiber communication systems
+
+These discussions represent the project's academic analysis, theoretical considerations, proposed applications, and research perspectives. They should not be interpreted as experimentally demonstrated improvements in transmission speed, signal quality, or communication performance.
+
+Overall, the project establishes an academic perspective connecting electromagnetic signal behavior with ultrafast laser processing, optical technologies, signal processing, and optical data communication—from physical signal propagation to application-layer data processing and communication protocols.
 
 ## References
 
-The following sources are listed in the academic presentation. Some bibliographic details are reproduced in the form available on the presentation's reference slide.
+The following sources are listed in the academic presentation. Online links are provided where available. Some bibliographic details are reproduced in the form available on the presentation's reference slide.
 
-1. N. Subrahmanyam and Brij Lal, *A Textbook of Optics*.
+1. N. Subrahmanyam and Brij Lal, *[A Textbook of Optics](https://books.google.com/books?id=_1a8wAEACAAJ)*. [Publisher information – S. Chand](https://www.schandpublishing.com/books/higher-education/physics/a-text-book-optics/9788121926119/).
+
 2. Encyclopaedia Britannica, [Unpolarized Light](https://www.britannica.com/science/light/Unpolarized-light).
-3. Dennis Goldstein, *Polarized Light*, Second Edition.
-4. Donald P. Leach and Albert Paul Malvino, *Digital Principles and Applications*, Seventh Edition.
-5. Wikipedia.
-6. [Fiber Lasers for Ultrafast Optics](https://www.researchgate.net/publication/225704433_Fiberlasers_for_ultrafast_optics).
-7. Behrouz A. Forouzan, *Data Communications and Networking*, Chapter 7: Transmission Media, page 198.
-8. Clifford Headley and Govind P. Agrawal, *Raman Amplification in Fiber Optical Communication Systems*, pages 23–24.
+
+3. Dennis H. Goldstein, *[Polarized Light, Second Edition, Revised and Expanded](https://www.gbv.de/dms/ilmenau/toc/377235016.PDF)*, Marcel Dekker, 2003.
+
+4. Donald P. Leach and Albert Paul Malvino, *Digital Principles and Applications*, Seventh Edition. [Library catalogue record](https://lib.cst.edu.bt/bib/5734).
+
+5. [Wikipedia](https://www.wikipedia.org/).
+
+6. M. E. Fermann, A. Galvanauskas, G. Sucha, and D. Harter, *[Fiber Lasers for Ultrafast Optics](https://www.researchgate.net/publication/225704433_Fiberlasers_for_ultrafast_optics)*.
+
+7. Behrouz A. Forouzan, *[Data Communications and Networking](https://library.ibsu.ac.pg/cgi-bin/koha/opac-detail.pl?biblionumber=2001)*, Chapter 7: Transmission Media, page 198.
+
+8. Clifford Headley and Govind P. Agrawal, *[Raman Amplification in Fiber Optical Communication Systems](https://books.google.com/books?id=llzJB8qKGBEC)*, pages 23–24.
 
 For formal academic reuse, the bibliographic details should be checked against the original publications and completed with the relevant publication years, publishers, editions, and identifiers where available.
 
@@ -284,11 +305,9 @@ For formal academic reuse, the bibliographic details should be checked against t
 
 ## Repository Status
 
-This repository is maintained as an archive of academic research and presentation materials.
+This repository preserves the original academic project documentation, thesis materials, and associated presentation resources for reference, educational purposes, and future academic development.
 
-It preserves the original academic project documentation and associated presentation resources for reference, educational purposes, and future academic development.
-
-The repository does not claim that every proposed application or interpretation presented in the materials has been experimentally verified.
+The repository does not claim that every proposed application or interpretation presented in these materials has been experimentally verified.
 
 Future professional projects, industry-related work, and separate academic engagements may be documented in their respective repositories.
 
