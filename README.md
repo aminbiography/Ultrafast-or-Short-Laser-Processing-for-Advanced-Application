@@ -20,115 +20,373 @@ The following resources provide access to the project documentation and presenta
 
 ---
 
-## Table of Contents
+## Thesis Project – Topic Summary
 
-1. [About the Project](#about-the-project)
-2. [Academic Background](#academic-background)
-3. [Research Areas](#research-areas)
-4. [Research Focus](#research-focus)
-5. [Academic Presentation](#academic-presentation)
-6. [Presentation Slide Gallery](#presentation-slide-gallery)
-7. [Key Topics Discussed](#key-topics-discussed)
-8. [Conclusion and Research Perspective](#conclusion-and-research-perspective)
-9. [References](#references)
-10. [Academic Context](#academic-context)
-11. [Repository Status](#repository-status)
-12. [Author](#author)
-13. [Copyright](#copyright)
+### 1. Introduction
+Overview of ultrafast and ultrashort-pulse laser technology and its potential applications in optical data communication.
+
+### 2. Laser Fundamentals
+Introduction to laser principles, laser types, coherence, monochromatic light, and stimulated emission.
+
+### 3. Electromagnetic Spectrum
+Overview of electromagnetic radiation, wavelength, frequency, and optical communication wavelengths.
+
+### 4. Light Propagation
+Refraction, reflection, diffraction, and total internal reflection in optical media.
+
+### 5. Interference of Light
+Constructive and destructive interference, coherence, phase difference, and path difference.
+
+### 6. Polarization of Light
+Unpolarized light, linear and elliptical polarization, polarization ellipses, and optical filters.
+
+### 7. Analog and Digital Signals
+Comparison of continuous and discrete signals, signal representation, and analog-to-digital and digital-to-analog conversion.
+
+### 8. Laser Properties
+Optical intensity, coherence, wavelength, pulse characteristics, and laser amplification.
+
+### 9. Working Principle of Laser
+Stimulated absorption, spontaneous emission, and stimulated emission.
+
+### 10. Ultrafast Laser Processing
+Ultrashort laser pulses, femtosecond technology, pulse generation, amplification, stretching, and compression.
+
+### 11. Optical-Electrical Signal Conversion
+Conversion and interaction of optical and electrical signals in communication systems.
+
+### 12. Transmission Media and Optical Fiber
+Guided and unguided transmission, optical fiber, infrared communication, and total internal reflection.
+
+### 13. Electromagnetism and Geomagnetism
+Discussion of electromagnetic principles, electric and magnetic fields, and geomagnetic considerations in optical communication.
+
+### 14. Potential Applications in Fiber-Optic Communication
+Exploration of ultrafast laser applications in optical signal processing, transmission performance, and advanced fiber-optic communication.
+
+### 15. Application Development
+An HTML, CSS, and JavaScript-based web interface featuring thesis information and an automated slideshow of 23 research graphics.
+
+### 16. Results and Conclusion
+Summary of the thesis discussion, proposed applications, and concluding research perspective.
 
 ---
 
-## About the Project
+## Application Source Code
 
-**Ultrafast or Short Laser Processing for Advanced Applications** is an academic research project developed in the field of Applied Physics and Electronics.
+The following HTML source code represents the original implementation of the thesis project's web application. It combines the thesis information page and a 23-image graphical slideshow using HTML, CSS, and JavaScript.
 
-The project explores the physical principles of laser generation, spontaneous and stimulated emission, ultrashort laser pulses, optical-fiber communication, and electromagnetic phenomena. It also considers how ultrafast laser technology and optical signal processing relate to the development of advanced optical communication systems.
 
-The academic materials combine theoretical discussions, schematic representations, technical illustrations, and a review of related scientific and technical references.
+**Source Codes**
 
-This repository serves as a digital archive of the project and its associated academic presentation.
+```html
+<!doctype html>
+<html>
+<head>
+<style>
+{box-sizing: border-box}
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: Arial;
+}
+.tablink {
+  background-color: #6f4e37;
+  color: #FFFFFF;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  font-size: 17px;
+  width: 50%;
+}
+.tablink:hover {
+  background-color: #800080;
+}
+.tabcontent {
+  color: #000000;
+  display: none;
+  padding: 100px 20px;
+  height: 100%;
+}
+#LASER {background-color: #FFFFFF;}
+#DC {background-color: #FFFFFF;}
+{box-sizing: border-box;}
+body {font-family: Verdana, sans-serif;}
+.mySlides {display: none;}
+img {vertical-align: middle;}
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+.dot {
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+.active {
+  background-color: #717171;
+}
+.fade {
+  -webkit-animation-name: fade;
+  -webkit-animation-duration: 1.5s;
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+@-webkit-keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+@media only screen and (max-width: 300px) {
+  .text {font-size: 11px}
+}
 
-## Academic Background
+.footer {
+   position: fixed;
+   left: 0;
+   bottom: 0;
+   width: 100%;
+   height:40px;
+   background-color: #6f4e37;
+   color: white;
+   text-align: center;
+}
+</style>
+</head>
+<body>
+<button class="tablink" onclick="openPage('LASER', this, '#6f4e37')" id="defaultOpen">Thesis project topics</button>
+<button class="tablink" onclick="openPage('DC', this, '#6f4e37')">Thesis project slide show</button>
+<div id="LASER" class="tabcontent">
+<h1><center>Thesis project on</center></h1>
+<h1><center>"Ultrafast or short wave LASER prossesing for advanced application"</center></h1>
+<h1><center>In optical Data communication</center></h1>
+<br>
+<h3><center>Supervisor</center></h3>
+<h3><center>Dr. Md. Shafiqul Islam</center></h3>
+<h4><center>Professor, Department of Physics</center><h4>
+<h4><center>Jahangirnagar University, Dhaka.</center><h4>
+<br>
+<h3><center>Presented by</center></h3>
+<h3><center>Mohammad Aminul Islam</center></h3>
+<center><h4>ID-20200407,4th Batch,MSc.in Applied Physics and Electronics (Under weekend program)</center><h4>
+<center><h4>Department of Physics.Jahangirnagar University, Dhaka.</center><h4>
+</div>
+<div id="DC" class="tabcontent">
+<div class="slideshow-container">
+<div class="mySlides fade">
+<div class="numbertext">1 / 23</div>
+<img src="Img/Figure-01.png" style="width:100%">
+<div class="text">Polarization</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">2 / 23</div>
+<img src="Img/Figure-02.png" style="width:100%">
+<div class="text">Electromagnetic</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">3 / 23</div>
+<img src="Img/Figure-03.png" style="width:100%">
+<div class="text">Interfarence</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">4 / 23</div>
+<img src="Img/Figure-04.png" style="width:100%">
+<div class="text">Polarization</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">5 / 23</div>
+<img src="Img/Figure-05.png" style="width:100%">
+<div class="text">Electromagnetic</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">6 / 23</div>
+<img src="Img/Figure-06.png" style="width:100%">
+<div class="text">Interfarence</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">7 / 23</div>
+<img src="Img/Figure-07.png" style="width:100%">
+<div class="text">Polarization</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">8 / 23</div>
+<img src="Img/Figure-08.png" style="width:100%">
+<div class="text">Electromagnetic</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">9 / 23</div>
+<img src="Img/Figure-09.png" style="width:100%">
+<div class="text">Interfarence</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">10 / 23</div>
+<img src="Img/Figure-10.png" style="width:100%">
+<div class="text">Polarization</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">11 / 23</div>
+<img src="Img/Figure-11.png" style="width:100%">
+<div class="text">Electromagnetic</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">12 / 23</div>
+<img src="Img/Figure-12.png" style="width:100%">
+<div class="text">Interfarence</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">13 / 23</div>
+<img src="Img/Figure-13.png" style="width:100%">
+<div class="text">Polarization</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">14 / 23</div>
+<img src="Img/Figure-14.png" style="width:100%">
+<div class="text">Electromagnetic</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">15 / 23</div>
+<img src="Img/Figure-15.png" style="width:100%">
+<div class="text">Interfarence</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">16 / 23</div>
+<img src="Img/Figure-16.png" style="width:100%">
+<div class="text">Polarization</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">17 / 23</div>
+<img src="Img/Figure-17.png" style="width:100%">
+<div class="text">Electromagnetic</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">18 / 23</div>
+<img src="Img/Figure-18.png" style="width:100%">
+<div class="text">Interfarence</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">19 / 23</div>
+<img src="Img/Figure-19.png" style="width:100%">
+<div class="text">Polarization</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">20 / 23</div>
+<img src="Img/Figure-20.png" style="width:100%">
+<div class="text">Electromagnetic</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">21 / 23</div>
+<img src="Img/Figure-21.png" style="width:100%">
+<div class="text">Interfarence</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">22 / 23</div>
+<img src="Img/Figure-22.png" style="width:100%">
+<div class="text">Electromagnetic</div>
+</div>
+<div class="mySlides fade">
+<div class="numbertext">23 / 23</div>
+<img src="Img/Figure-23.png" style="width:100%">
+<div class="text">Interfarence</div>
+</div>
+</div>
+<br>
+<div style="text-align:center">
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+</div>
+<script>
+var slideIndex = 0;
+showSlides();
+function showSlides() {
+  var i;
+  var slides = document.getElementsByClassName("mySlides");
+  var dots = document.getElementsByClassName("dot");
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";
+  dots[slideIndex-1].className += " active";
+  setTimeout(showSlides, 2000);
+}
+</script>
+</div>
+<script>
+function openPage(pageName,elmnt,color) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].style.backgroundColor = "";
+  }
+  document.getElementById(pageName).style.display = "block";
+  elmnt.style.backgroundColor = color;
+}
+document.getElementById("defaultOpen").click();
+</script>
+<div class="footer">
+<marquee><strong><p>Ultrafast or Short Wave Laser Advanced Application in Fiber Optic Data Communication</p></strong></marquee>
+<div id="Home" class="tabcontent">
+</div>
+</body>
+</html>
+```
 
-The project was prepared as part of the **MSc in Applied Physics and Electronics (Weekend Program)** at **Jahangirnagar University (JU), Bangladesh**.
-
-The academic work focuses on connecting fundamental physical principles with technological applications, particularly in laser physics, optical signal transmission, and communication systems.
-
-The project discusses the role of light, electromagnetic phenomena, energy transitions, optical fibers, and ultrafast laser pulses in advanced optical technologies.
-
-## Research Areas
-
-The project covers the following related technical areas:
-
-- Ultrafast and ultrashort laser technology
-- Laser production and amplification
-- Spontaneous and stimulated emission
-- Optical physics and electromagnetic principles
-- Optical-fiber communication systems
-- Optical signal transmission and processing
-- Fiber-optic transmission media
-- Pulse shaping, dispersion, and amplification
-- Data transmission and communication technologies
-
-## Research Focus
-
-### 1. Laser Physics and Emission Processes
-
-The presentation discusses two fundamental processes involved in laser generation:
-
-- **Spontaneous emission:** An excited atom or electron transitions to a lower energy state and releases energy in the form of a photon.
-- **Stimulated emission:** An incoming photon stimulates an excited atom to emit another photon with matching frequency, phase, and polarization under the appropriate conditions.
-
-These processes provide the physical foundation for understanding laser operation and coherent light generation.
-
-### 2. Ultrafast Laser Production and Amplification
-
-The project includes schematic representations of laser production and pulse amplification.
-
-Topics discussed include:
-
-- Laser gain media
-- Stimulated emission
-- Optical pulse propagation
-- Pulse stretching
-- Pulse amplification
-- Pulse compression
-- Ultrashort pulse generation
-
-The presentation illustrates a laser pulse amplification arrangement involving a stretcher, gain medium, and compressor.
-
-### 3. Optical Fiber Communication
-
-Optical fiber is discussed as a transmission medium for optical data communication.
-
-The presentation introduces:
-
-- Fiber core and cladding
-- Refractive-index differences
-- Total internal reflection
-- Optical signal propagation
-- Fiber-optic cable construction
-- Optical communication applications
-
-It also considers the relationship between optical signal transmission and the physical characteristics of the transmission medium.
-
-### 4. Electromagnetic Principles and Geomagnetism
-
-The academic presentation discusses electric and magnetic fields, moving charges, magnetic-field behavior, and Earth's magnetic field.
-
-It raises a question about whether magnetic shielding around optical-fiber communication infrastructure could be relevant to communication performance.
-
-This is presented as a topic for consideration rather than an experimentally established improvement in fiber-optic transmission.
-
-### 5. Optical Signal Processing
-
-The project considers the relationship between optical signals, pulse duration, wavelength, and electromagnetic principles.
-
-The broader research perspective connects physical signal processing with optical communication and the processing of transmitted information.
-
-### 6. Data Communication Systems
-
-The related academic presentation also discusses data transmission media and communication technologies, providing context for understanding optical fiber alongside other transmission methods.
+**Note:** This section preserves the original application source as supplied for documentation. The referenced image files must remain available in the `Img/` directory for the slideshow to display correctly.
 
 ---
 
@@ -237,15 +495,9 @@ The presentation and project materials include the following concepts:
 | Optical communication        | Signal transmission through fiber-optic media            |
 | Ultrafast laser applications | Potential relevance to advanced optical systems          |
 
-## Conclusion and Research Perspective
+---
 
-This academic project is primarily concerned with electromagnetic fields associated with signal propagation and their relationship to ultrafast laser processing, optical signal characteristics, and advanced data communication.
-
-The research brings together electromagnetic principles, laser physics, ultrafast optical pulses, optical-fiber communication, signal processing, and digital communication systems. It considers how the electromagnetic properties of signals relate to their generation, processing, propagation, transmission, and reception.
-
-The project discusses the generation of ultrashort laser pulses through the coherent emission of multiple light modes in phase. It also examines the broad energy bandwidth associated with ultrashort pulses and the relationship between time and frequency described by the Fourier transform.
-
-**Technical Challenges and Areas for Investigation**
+**Challenges and Areas for Investigation**
 
 - Electromagnetic field behavior associated with signal propagation
 - Signal processing, signal strength, and signal quality
