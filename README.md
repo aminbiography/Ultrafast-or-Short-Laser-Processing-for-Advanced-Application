@@ -480,23 +480,6 @@ document.getElementById("defaultOpen").click();
 
 ---
 
-## Key Topics Discussed
-
-The presentation and project materials include the following concepts:
-
-| Topic                        | Main concepts                                            |
-| ---------------------------- | -------------------------------------------------------- |
-| Spontaneous emission         | Excited-state transitions and photon emission            |
-| Stimulated emission          | Photon interaction and coherent emission                 |
-| Laser production             | Gain medium and laser generation                         |
-| Pulse amplification          | Stretching, amplification, and compression               |
-| Optical fiber                | Core, cladding, and total internal reflection            |
-| Geomagnetism                 | Earth's magnetic field and magnetic-field considerations |
-| Optical communication        | Signal transmission through fiber-optic media            |
-| Ultrafast laser applications | Potential relevance to advanced optical systems          |
-
----
-
 **Challenges and Areas for Investigation**
 
 - Electromagnetic field behavior associated with signal propagation
