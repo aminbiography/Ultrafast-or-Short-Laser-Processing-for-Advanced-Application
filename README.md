@@ -27,7 +27,7 @@ The following resources provide access to the project documentation and presenta
 ### 1. Introduction
 Overview of ultrafast and ultrashort-pulse laser technology and its potential applications in optical data communication.
 
-### 2. Laser Fundamentals
+### 2. Laser principles
 Introduction to laser principles, laser types, coherence, monochromatic light, and stimulated emission.
 
 ### 3. Electromagnetic Spectrum
@@ -505,7 +505,7 @@ document.getElementById("defaultOpen").click();
 
 
 
-The project establishes an academic perspective connecting electromagnetic signal behavior with ultrafast laser processing, optical technologies, signal processing, and optical data communication—from physical signal propagation to application-layer data processing and communication protocols.
+The project establishes an academic perspective connecting electromagnetic signal behavior with ultrafast laser processing, optical technologies, signal processing, and optical data communication-from physical signal propagation to application-layer data processing and communication protocols.
 
 ## References
 
@@ -545,8 +545,6 @@ For formal academic reuse, the bibliographic details should be checked against t
 ## Repository Status
 
 This repository preserves the original academic project documentation, thesis materials, and associated presentation resources for reference, educational purposes, and future academic development.
-
-The repository does not claim that every proposed application or interpretation presented in these materials has been experimentally verified.
 
 Future professional projects, industry-related work, and separate academic engagements may be documented in their respective repositories.
 
