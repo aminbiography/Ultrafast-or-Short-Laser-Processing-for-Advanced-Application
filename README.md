@@ -488,6 +488,7 @@ document.getElementById("defaultOpen").click();
 - Dispersion control
 - Laser-induced damage
 - Reflectivity
+- Bandwidth and latency
 - Development of advanced optical components and coating solutions
 
 **Broader Research Directions**
@@ -498,6 +499,8 @@ document.getElementById("defaultOpen").click();
 - Examining optical data communication in relation to network protocols and the application layer
 - Considering the potential application of ultrafast laser technology in optical-fiber communication for higher-speed signal transmission
 - Exploring whether magnetic-field observation or shielding could be relevant to optical-fiber communication systems
+- Alongside bandwidth and latency, HTTPS/TLS is a core pillar of network design.
+
 
 
 The project establishes an academic perspective connecting electromagnetic signal behavior with ultrafast laser processing, optical technologies, signal processing, and optical data communication—from physical signal propagation to application-layer data processing and communication protocols.
