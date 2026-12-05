@@ -14,7 +14,7 @@ The following resources provide access to the project documentation and presenta
 
 | Resource                                                                                                                              | Description                                                                                      |
 | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| [Live Web-Based Academic Project](https://aminbiography.github.io/Ultrafast-or-short-laser-processing-for-advanced-application/)      | Browse the academic web-based project documentation.                                                      |
+| [Live Web-Based Academic Project](https://aminbiography.github.io/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/)      | Browse the academic web-based project documentation.                                                      |
 | [Academic Presentation – Google Slides](https://docs.google.com/presentation/d/1s9r5FhZTcpHJZlg9hu3Xsdx208VXPMyY/edit?usp=drive_link) | View the academic presentation.|
 | [Full Academic Project Submission](https://drive.google.com/file/d/1DtaJGHYT3bGVtbr73UM-v-reJjPlPk1l/view)                            | Access the full academic project submission.                                                     |
 
@@ -386,7 +386,7 @@ document.getElementById("defaultOpen").click();
 </html>
 ```
 
-**Note:** This section preserves the original application source as supplied for documentation. The referenced image files must remain available in the `Img/` directory for the slideshow to display correctly.
+**Live Website:** [View the Live Website](https://aminbiography.github.io/Ultrafast-or-Short-Laser-Processing-for-Advanced-Application/)
 
 ---
 
