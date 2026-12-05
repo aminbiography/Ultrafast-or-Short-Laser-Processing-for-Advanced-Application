@@ -499,9 +499,8 @@ document.getElementById("defaultOpen").click();
 - Considering the potential application of ultrafast laser technology in optical-fiber communication for higher-speed signal transmission
 - Exploring whether magnetic-field observation or shielding could be relevant to optical-fiber communication systems
 
-These discussions represent the project's academic analysis, theoretical considerations, proposed applications, and research perspectives. They should not be interpreted as experimentally demonstrated improvements in transmission speed, signal quality, or communication performance.
 
-Overall, the project establishes an academic perspective connecting electromagnetic signal behavior with ultrafast laser processing, optical technologies, signal processing, and optical data communication—from physical signal propagation to application-layer data processing and communication protocols.
+The project establishes an academic perspective connecting electromagnetic signal behavior with ultrafast laser processing, optical technologies, signal processing, and optical data communication—from physical signal propagation to application-layer data processing and communication protocols.
 
 ## References
 
