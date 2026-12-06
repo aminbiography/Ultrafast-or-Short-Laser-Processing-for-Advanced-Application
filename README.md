@@ -1,7 +1,13 @@
 <p align="center">
   <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-03-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 03">
-  <img src="https://img.shields.io/badge/Development-HTML5%20%26%20Vanilla%20CSS3-purple?style=for-the-badge" alt="HTML5, Vanilla CSS3 & JavaScript Development">
+  <img src="https://img.shields.io/badge/Development-HTML5%20%26%20Vanilla%20CSS3-purple?style=for-the-badge" alt="HTML5 & Vanilla CSS3 Development">
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Academic%20Thesis%20Project-purple?style=for-the-badge" alt="Academic Thesis Project">
+</p>
+
+---
 
 # Ultrafast or Short Laser Processing for Advanced Applications
 
