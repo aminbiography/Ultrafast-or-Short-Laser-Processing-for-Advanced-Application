@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Project-Academic%20Thesis%20Project-purple?style=for-the-badge" alt="Academic Thesis Project">
+  <img src="https://img.shields.io/badge/Project-Academic%20Thesis%20Project-orange?style=for-the-badge" alt="Academic Thesis Project">
 </p>
 
 ---
