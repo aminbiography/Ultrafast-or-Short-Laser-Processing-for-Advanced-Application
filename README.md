@@ -585,13 +585,7 @@ All original materials are protected by applicable copyright laws. Reproduction,
 
 ## Research and Keywords
 
-#UltrafastLaserProcessing #ShortPulseLaser #UltrashortPulseLaser #LaserTechnology #Photonics #AppliedPhysics #Electronics #OpticalEngineering #OpticalCommunication #OpticalFiber #OpticalDataCommunication #OpticalSignalProcessing #SignalProcessing #SignalTransmission #CommunicationSystems #DataTransmission #ApplicationLayer #ApplicationLayerProtocols #NetworkSecurity #CyberSecurity #InformationSecurity #ResearchProject #ThesisResearch #JahangirnagarUniversity #MohammadAminulIslam
-
-
-
-
-
-
+#UltrafastLaserProcessing #ShortPulseLaser #UltrashortPulseLaser #LaserTechnology #Photonics #AppliedPhysics #Electronics #OpticalEngineering #OpticalCommunication #OpticalFiber #OpticalDataCommunication #OpticalSignalProcessing #SignalProcessing #SignalTransmission #CommunicationSystems #DataTransmission #ApplicationLayer #ApplicationDevelopment #WebDevelopment #HTML5 #CSS3 #JavaScript #ApplicationLayerProtocols #NetworkSecurity #CyberSecurity #InformationSecurity #ResearchProject #ThesisResearch #JahangirnagarUniversity #MohammadAminulIslam
 
 
 
